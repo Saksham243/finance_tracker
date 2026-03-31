@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100;
+}
+
+/* Fix Windows/Chrome select option contrast with dark UI */
+select option {
+  background-color: #0f172a; /* slate-900 */
+  color: #ffffff;
+}
